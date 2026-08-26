@@ -1,0 +1,16 @@
+a=18
+b=9
+print(a/b)
+a=9
+b=3
+print(a**b)
+a=18
+b=7
+print(a//b)
+a=1
+b=2
+c=2
+print(a/(b**c))
+a=4
+b=6
+print(a%b)
