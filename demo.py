@@ -88,3 +88,38 @@
 # numbers = [1, 2, 3, 4, 5];
 # result = numbers.remove(3)
 # print(numbers)
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.clear()
+# print(numbers)
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.index(5)
+# print(result)
+
+
+# numbers = [1, 2, 3, 4, 5,3];
+# result = numbers.count(3)
+# print(result)
+
+
+
+# numbers = [5,2,1,3,4];
+# result = numbers.sort()
+# print(numbers)
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.reverse()
+# print(numbers)
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# del numbers[2]
+# print(numbers)
+
+
+
