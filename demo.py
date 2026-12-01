@@ -53,3 +53,38 @@
 # print(datetime.datetime.now().year)
 
 
+# import het
+
+# print("module name:", __name__)
+
+# def greet():
+#     print("hello students")
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.pop(3)
+# print(numbers)
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.append(2);
+# print(numbers)
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.insert(6,7);
+# print(numbers)
+
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.extend([6,7]);
+# print(numbers)
+
+
+# numbers = [1, 2, 3, 4, 5];
+# result = numbers.remove(3)
+# print(numbers)
