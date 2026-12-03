@@ -121,5 +121,19 @@
 # del numbers[2]
 # print(numbers)
 
+# for matrix input code #
 
+row = int(input("enter any number of rows: "))
+col = int(input("enter any number of columns: "))
+matrix = []         
+for i in range(row):
+    lst = []
+    for j in range(col):
+        element = int(input(f"Enter element for row {i,j}: "))
+        lst.append(element)
+    matrix.append(lst)
 
+for i in range(row):
+    # for j in range(col):
+        print(matrix[i])
+    # print()
