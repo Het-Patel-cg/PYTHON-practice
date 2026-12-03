@@ -137,3 +137,31 @@
     # for j in range(col):
         # print(matrix[i])
     # print()
+
+
+
+# numbers = {10, 20, 30}
+# numbers.pop()
+# print(numbers)
+
+
+# numbers = {10, 20, 30}
+# numbers.clear()
+# print(numbers)
+
+
+# numbers = {10, 20,30}
+# numbers.add(40)
+# print(numbers)
+
+
+# numbers = {10,20, 30}
+# numbers.discard(20)
+# print(numbers)
+
+# numbers = {10, 20, 30}
+# numbers.remove(10)
+# print(numbers)
+
+
+
