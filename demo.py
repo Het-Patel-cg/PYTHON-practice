@@ -165,3 +165,11 @@
 
 
 
+# set = {}
+# print(set)
+
+
+# person = {"name": "het", "age": 18, 1:"hi"}
+# person.update({"course":["python", {"marks":92}]})
+# print(person["course"][1]["marks"])
+
