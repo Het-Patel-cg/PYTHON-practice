@@ -1,14 +1,14 @@
-# def make_counter():
-#     count = 0
-#     def increment():
-#         nonlocal count
-#         count += 1
-#         return count
-#     return increment
-# counter = make_counter()
-# print(counter())  
-# print(counter())  
-# print(counter())
+def make_counter():
+    count = 0
+    def increment():
+        nonlocal count
+        count += 1
+        return count
+    return increment
+counter = make_counter()
+print(counter())  
+print(counter())  
+print(counter())
 
 
 # count = 0
@@ -172,4 +172,33 @@
 # person = {"name": "het", "age": 18, 1:"hi"}
 # person.update({"course":["python", {"marks":92}]})
 # print(person["course"][1]["marks"])
+
+
+
+# file = open("data/marks.txt", "r", encoding="utf-8")
+# total = 0
+# count = 0
+# for line in file:
+#     text = line.strip()
+#     if text!= "":
+#         marks = int(text)
+#         total += marks
+#         count += 1
+# file.close()
+# print("total:", total)
+# if count > 0:
+#     print("average:", total / count)
+# else:
+#     print("no marks available")
+
+
+
+
+# with open("story.txt", "r", encoding="utf-8") as file:
+#     count = 0
+#     for char in file.read():
+#         if not char.isspace():
+#             count += 1
+#     print(count)
+
 
