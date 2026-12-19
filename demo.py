@@ -202,3 +202,104 @@
 #     print(count)
 
 
+
+
+
+# import csv
+
+# with open('output.csv', 'w', encoding='utf-8', newline='') as file:
+#     writer = csv.writer(file)
+#     writer.writerow(['name', 'marks'])
+#     writer.writerows([['Ravi', 80], ['Neha', 90]])
+
+
+
+
+# import csv
+
+# total = 0
+# count = 0
+# with open('students.csv', 'r', encoding='utf-8', newline='') as file:
+#     reader = csv.DictReader(file)
+#     for row in reader:
+#         marks = int(row['marks'])
+#         total += marks
+#         count += 1
+#         if marks >= 80:
+#             print(row['name'])
+
+# print('Total:', total)
+# if count > 0:
+#     print('Average:', total / count)
+# else:
+#     print('No student records')
+
+
+
+# import json
+
+
+# studnet =  {'name': "het", 'marks': 100, 'passed': True}
+# with open('result.json', 'w', encoding='utf-8') as file:
+#     json.dump(studnet, file, indent=4, ensure_ascii= False)
+
+
+
+
+
+# import json
+
+# student = {'name': 'Neha', 'marks': 90, 'passed': True}
+# with open('result.json', 'w', encoding='utf-8') as file:
+#     json.dump(student, file, indent=4, ensure_ascii=False)
+
+
+
+
+# import json
+# import csv
+
+# with open("data.json", "r", encoding="utf-8") as file:
+#     data = json.load(file)
+
+#     headers = []
+#     remaining_rows = []
+
+#     for i in data[0].keys():
+#         headers.append(i)
+
+#     for j in data:
+#         val = []
+
+#         for k in j.values():
+#             val.append(k)
+
+#         remaining_rows.append(val)
+
+# with open("output.csv", "w", encoding="utf-8", newline="") as csvfile:
+#     write = csv.writer(csvfile)
+
+#     write.writerow(headers)
+#     write.writerows(remaining_rows)
+
+
+
+
+
+# import json
+# import csv
+
+# with open("data.json", "r", encoding="utf-8") as file:
+#     data = json.load(file)
+
+#     all_rows = [list(data[0].keys())]
+#     for row in data:
+#         all_rows.append(list(row.values()))
+
+# with open("output.csv", "w", encoding="utf-8", newline="") as csvfile:
+#     write = csv.writer(csvfile)
+
+#     write.writerows(all_rows)
+
+
+
